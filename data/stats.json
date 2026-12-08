@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "product": "TESSERA Evidence Hub",
+    "section": "Khảo sát thực trạng ứng dụng CNTT trong kiểm tra, đánh giá",
+    "slogan": "TESSERA – kiến tạo bức tranh đánh giá năng lực",
+    "initiative": "Xây dựng, phát triển và vận hành TESSERA – Hệ sinh thái kiến tạo bức tranh đánh giá đa chiều năng lực học sinh trong dạy học môn Công nghệ 12.",
+    "author": "Phạm Duy Sơn",
+    "school": "Trường THPT số 1 Trần Cao Vân",
+    "n_respondents": 50,
+    "n_questions": 5,
+    "survey_type": "thuc_trang",
+    "survey_window": {
+      "date": "25/10/2025",
+      "time_start": "20:11:11",
+      "time_end": "20:13:46",
+      "span_seconds": 155,
+      "note": "Theo chỉ định tác giả sáng kiến: ngày khảo sát trình bày 25/10/2025; đồng nhất với mốc thực nghiệm 10/12/2025 và được hiểu như mốc đo hiệu quả trước–sau."
+    },
+    "experiment": {
+      "school_year": "2025–2026",
+      "tessera_start": "10/12/2025",
+      "classes": [
+        "12A3",
+        "12A4",
+        "12A8",
+        "12A9",
+        "12A10"
+      ],
+      "students": 235
+    },
+    "privacy": "Giao diện công khai chỉ hiển thị thống kê tổng hợp; không hiển thị dấu thời gian từng phản hồi; không cấp quyền quản trị dữ liệu.",
+    "built_at": "2026-12-08 13:30"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "title": "Câu 1: Thâm niên giảng dạy của Thầy/Cô là bao nhiêu?",
+      "items": [
+        {
+          "label": "Dưới 5 năm",
+          "count": 8,
+          "pct": 16.0
+        },
+        {
+          "label": "Từ 5 - 10 năm",
+          "count": 30,
+          "pct": 60.0
+        },
+        {
+          "label": "Trên 10 năm",
+          "count": 12,
+          "pct": 24.0
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "title": "Câu 2: Thầy/Cô đang trực tiếp giảng dạy bộ môn nào?",
+      "items": [
+        {
+          "label": "Công nghệ",
+          "count": 10,
+          "pct": 20.0
+        },
+        {
+          "label": "Tin học",
+          "count": 8,
+          "pct": 16.0
+        },
+        {
+          "label": "Sinh học",
+          "count": 8,
+          "pct": 16.0
+        },
+        {
+          "label": "Toán",
+          "count": 7,
+          "pct": 14.0
+        },
+        {
+          "label": "Khác",
+          "count": 6,
+          "pct": 12.0
+        },
+        {
+          "label": "Hóa học",
+          "count": 6,
+          "pct": 12.0
+        },
+        {
+          "label": "Vật Lý",
+          "count": 5,
+          "pct": 10.0
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "title": "Câu 3: Thầy/Cô có thường xuyên sử dụng các nền tảng trực tuyến để kiểm tra, đánh giá học sinh không?",
+      "items": [
+        {
+          "label": "Rất thường xuyên",
+          "count": 15,
+          "pct": 30.0
+        },
+        {
+          "label": "Thỉnh thoảng",
+          "count": 21,
+          "pct": 42.0
+        },
+        {
+          "label": "Rất hiếm khi",
+          "count": 14,
+          "pct": 28.0
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "multi",
+      "title": "Câu 4: Trong quá trình tổ chức, Thầy/Cô gặp những rào cản lớn nhất nào?",
+      "respondents": 50,
+      "note": "Câu nhiều lựa chọn: tỷ lệ = số người chọn / số người trả lời; tổng % có thể > 100.",
+      "options": [
+        {
+          "label": "Mất nhiều thời gian chấm Rubric thủ công bằng giấy",
+          "count": 46,
+          "pct": 92.0
+        },
+        {
+          "label": "Học sinh gian lận bằng thủ thuật Web (F12) và AI",
+          "count": 43,
+          "pct": 86.0
+        },
+        {
+          "label": "Bị phân mảnh do dùng quá nhiều phần mềm rời rạc",
+          "count": 40,
+          "pct": 80.0
+        },
+        {
+          "label": "Nghẽn Wi-Fi trường học, học sinh thiếu mạng 4G",
+          "count": 37,
+          "pct": 74.0
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "title": "Câu 5: Thầy/Cô mong chờ tính năng nào nhất ở một hệ sinh thái kiểm tra đánh giá thế hệ mới?",
+      "respondents": 50,
+      "note": "Câu nhiều lựa chọn: tỷ lệ = số người chọn / số người trả lời; tổng % có thể > 100.",
+      "options": [
+        {
+          "label": "Tích hợp \"Tất cả trong một\" (All-in-One)",
+          "count": 50,
+          "pct": 100.0
+        },
+        {
+          "label": "Chống gian lận bằng AI",
+          "count": 34,
+          "pct": 68.0
+        },
+        {
+          "label": "Tiết kiệm băng thông, hoạt động mượt trên máy yếu",
+          "count": 34,
+          "pct": 68.0
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "key": "rubric",
+      "label": "Áp lực chấm Rubric thủ công",
+      "count": 46,
+      "pct": 92.0
+    },
+    {
+      "key": "cheat",
+      "label": "Gian lận Web (F12) và AI",
+      "count": 43,
+      "pct": 86.0
+    },
+    {
+      "key": "fragment",
+      "label": "Công cụ đánh giá phân mảnh",
+      "count": 40,
+      "pct": 80.0
+    },
+    {
+      "key": "wifi",
+      "label": "Nghẽn Wi-Fi / thiếu mạng 4G",
+      "count": 37,
+      "pct": 74.0
+    }
+  ]
+}

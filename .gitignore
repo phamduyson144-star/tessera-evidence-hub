@@ -1,0 +1,4 @@
+private/
+*.csv
+.env*
+**/survey_raw*

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="TESSERA Evidence Hub — Báo cáo trực quan kết quả khảo sát thực trạng ứng dụng CNTT trong kiểm tra, đánh giá (50 giáo viên)." />
+  <meta name="theme-color" content="#06161c" />
+  <title>TESSERA Evidence Hub · Khảo sát thực trạng CNTT trong KTĐG</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/app.css?v=6.2b" />
+  <script defer src="assets/vendor/chart.umd.min.js"></script>
+  <script defer src="assets/js/app.js?v=8b"></script>
+</head>
+<body>
+  <a class="skip" href="#noi-dung">Bỏ qua điều hướng</a>
+
+  <header class="hero">
+    <div class="wrap">
+      <div class="brand-row rise">
+        <div>
+          <p class="brand-mark">TESSERA <span>Evidence Hub</span></p>
+          <p class="slogan">TESSERA – kiến tạo bức tranh đánh giá năng lực.</p>
+        </div>
+        <div class="badge-stack">
+          <div class="badge" id="badgeScope">Minh chứng khảo sát · 50 giáo viên</div>
+          <button type="button" class="fx-toggle" id="fxToggle" aria-pressed="false" title="Bật / tắt hiệu ứng phát sáng">✦ Hiệu ứng</button>
+        </div>
+      </div>
+
+      <div class="hero-panel">
+        <section class="glass intro rise d1" aria-labelledby="tieu-de">
+          <h1 id="tieu-de">Khảo sát thực trạng ứng dụng CNTT trong kiểm tra, đánh giá</h1>
+          <p>
+            Báo cáo trực quan kết quả khảo sát thực trạng ứng dụng công nghệ thông tin
+            trong kiểm tra, đánh giá. Số liệu được thống kê từ dữ liệu khảo sát gốc;
+            giao diện công khai chỉ trình bày kết quả tổng hợp đã kiểm chứng.
+          </p>
+          <div class="meta-grid" id="metaGrid"></div>
+        </section>
+
+        <section class="glass pulse-board rise d2" aria-labelledby="phat-hien">
+          <h2 id="phat-hien">Phát hiện nổi bật</h2>
+          <p class="sub">Bốn rào cản được lựa chọn nhiều nhất trong mẫu 50 giáo viên (Câu 4).</p>
+          <div class="pulse-list" id="pulseList"></div>
+        </section>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sticky-nav" aria-label="Mục lục báo cáo">
+    <div class="wrap nav-inner" id="navInner">
+      <a href="#tong-quan">Tổng quan</a>
+      <a href="#q1">Câu 1</a>
+      <a href="#q2">Câu 2</a>
+      <a href="#q3">Câu 3</a>
+      <a href="#q4">Câu 4</a>
+      <a href="#q5">Câu 5</a>
+      <a href="#phuong-phap">Phương pháp</a>
+      <a href="#nguon">Nguồn</a>
+    </div>
+  </nav>
+
+  <main id="noi-dung" class="wrap">
+    <section class="section" id="tong-quan">
+      <div class="section-head">
+        <div>
+          <h2>Tổng quan khảo sát</h2>
+          <p>Tóm tắt mục đích, quy mô và các phát hiện chính. Đây là khảo sát thực trạng và nhu cầu, không phải đo lường hiệu quả trước–sau.</p>
+        </div>
+        <span class="chip">Cấp độ 1 · Tiếp cận nhanh</span>
+      </div>
+      <div class="glass method" id="overviewBox"></div>
+    </section>
+
+    <section class="section" id="chi-tiet">
+      <div class="section-head">
+        <div>
+          <h2>Chi tiết 05 câu hỏi</h2>
+          <p>Mỗi câu gồm biểu đồ, bảng số liệu và nhận định ngắn. Có thể chạm các mục ở khung phát hiện nổi bật để chuyển tới Câu 4.</p>
+        </div>
+        <span class="chip">Cấp độ 2 · Khám phá chuyên sâu</span>
+      </div>
+      <div class="q-grid" id="questionGrid"></div>
+    </section>
+
+    <section class="section" id="phuong-phap">
+      <div class="glass method rise">
+        <h2>Phương pháp thống kê</h2>
+        <ul id="methodList"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="nguon">
+      <div class="glass footer-panel rise">
+        <h2>Nguồn minh chứng &amp; phiên bản</h2>
+        <p id="sourceNote" style="margin:0;color:var(--muted-on-panel);line-height:1.65"></p>
+        <div class="links">
+          <a class="btn primary" id="linkForms" href="#" target="_blank" rel="noopener">Mở minh chứng Google Forms</a>
+          <a class="btn" id="linkPdf" href="exports/pdf/bao-cao-khao-sat.pdf" download>Tải báo cáo PDF</a>
+          <a class="btn" href="data/stats.json" download>Tải dữ liệu tổng hợp (JSON)</a>
+        </div>
+        <p id="versionLine" style="margin:1rem 0 0;color:var(--muted-on-panel);font-size:.88rem"></p>
+      </div>
+    </section>
+
+    <p class="footer-note">
+      Tác giả sáng kiến: Phạm Duy Sơn · Trường THPT số 1 Trần Cao Vân ·
+      TESSERA Evidence Hub chỉ công bố thống kê tổng hợp đã kiểm tra quyền riêng tư.
+    </p>
+  </main>
+</body>
+</html>
